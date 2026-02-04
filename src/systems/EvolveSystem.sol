@@ -2,7 +2,7 @@
 pragma solidity >=0.8.21;
 
 import { System } from "@latticexyz/world/src/System.sol";
-import { Spore, Grid } from "../codegen/index.sol";
+import { Spore, Grid, SporeData, GridData } from "../codegen/index.sol";
 
 contract EvolveSystem is System {
     uint256 public constant GRID_WIDTH = 20;

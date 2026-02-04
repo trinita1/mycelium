@@ -2,7 +2,7 @@
 pragma solidity >=0.8.21;
 
 import { System } from "@latticexyz/world/src/System.sol";
-import { Spore, Grid, Config } from "../codegen/index.sol";
+import { Spore, Grid, Config, SporeData, GridData } from "../codegen/index.sol";
 import { addressToEntityKey } from "../addressToEntityKey.sol";
 
 contract PlantSystem is System {
