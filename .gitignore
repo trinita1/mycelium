@@ -7,3 +7,5 @@ cache
 dist
 *.log
 lib/
+packages/client/dist
+packages/client/node_modules
